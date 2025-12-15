@@ -1,0 +1,7 @@
+.same { background:#dcfce7; }       /* green */
+.diff { background:#fee2e2; }       /* red */
+.missing { background:#fef9c3; }    /* yellow */
+.cell-diff {
+    background:#fecaca;
+    font-weight:600;
+}

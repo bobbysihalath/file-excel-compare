@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 p-6">
+<div class="max-w-6xl mx-auto bg-white p-6 rounded shadow">
+    <h1 class="text-2xl font-bold mb-4">Excel Compare Tool</h1>
+
+    <input type="file" id="fileA" />
+    <input type="file" id="fileB" />
+
+    <input class="border p-2" placeholder="Key Column (ID)" id="key" />
+
+    <label><input type="checkbox" id="ignoreCase"> Ignore Case</label>
+    <label><input type="checkbox" id="ignoreSpace"> Ignore Space</label>
+
+    <button onclick="compare()" class="bg-blue-600 text-white px-4 py-2 rounded">
+        Compare
+    </button>
+
+    <div id="progress" class="hidden mt-4">⏳ Comparing...</div>
+    <div id="result" class="mt-6"></div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
